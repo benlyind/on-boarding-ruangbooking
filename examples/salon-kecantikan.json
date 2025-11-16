@@ -1,0 +1,116 @@
+{
+  "business_type": "salon_kecantikan",
+  "business_name": "Bella Beauty Salon",
+  "location": {
+    "city": "Jakarta Selatan",
+    "province": "DKI Jakarta",
+    "address": "Jl. Panglima Polim Raya No. 88, Kebayoran Baru, Jakarta Selatan 12160"
+  },
+  "contact": {
+    "whatsapp": "6281234567890",
+    "email": "info@bellabeauty.id",
+    "phone": "+62 21 7234 5678"
+  },
+  "social_media": {
+    "instagram": "@bellabeauty.id",
+    "facebook": "BellaBeautyJakarta",
+    "tiktok": "@bellabeauty"
+  },
+  "working_hours": {
+    "days": "Senin - Minggu",
+    "hours": "09:00 - 21:00",
+    "off_days": "Hari Raya Nasional"
+  },
+  "services": [
+    {
+      "name": "Creambath Treatment",
+      "price": 150000,
+      "duration": 60,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Hair Spa Premium",
+      "price": 250000,
+      "duration": 90,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Smoothing + Vitamin",
+      "price": 850000,
+      "duration": 180,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Hair Coloring",
+      "price": 500000,
+      "duration": 120,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Facial Acne Treatment",
+      "price": 200000,
+      "duration": 60,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Facial Brightening",
+      "price": 350000,
+      "duration": 90,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Manicure & Pedicure",
+      "price": 180000,
+      "duration": 90,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Eyelash Extension",
+      "price": 300000,
+      "duration": 120,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Make Up Party",
+      "price": 400000,
+      "duration": 90,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Bridal Package Premium",
+      "price": 3500000,
+      "duration": 240,
+      "capacity": 1,
+      "is_addon": false
+    }
+  ],
+  "target_customer": "Wanita usia 20-50 tahun yang peduli penampilan dan kecantikan, mencari perawatan profesional dengan produk berkualitas dan hasil maksimal",
+  "brand_vibe": "luxury_exclusive",
+  "brand_colors": {
+    "primary": "#D4AF37",
+    "secondary": "#8B4789"
+  },
+  "unique_selling_point": "Salon premium dengan peralatan modern, produk berkualitas tinggi, dan beautician berpengalaman. Suasana nyaman dan eksklusif untuk pengalaman perawatan kecantikan terbaik",
+  "vision": "Menjadi salon kecantikan terpercaya di Jakarta dengan memberikan layanan terbaik, hasil memuaskan, dan pengalaman yang berkesan untuk setiap klien",
+  "key_advantages": [
+    "Beautician bersertifikat profesional dengan pengalaman 5+ tahun",
+    "Produk perawatan premium dari brand internasional terkemuka",
+    "Ruang treatment private dan nyaman dengan AC",
+    "Peralatan modern dan steril sesuai standar kesehatan",
+    "Konsultasi gratis sebelum treatment",
+    "Parkir luas dan mudah diakses",
+    "Membership reward untuk pelanggan setia",
+    "Promo menarik setiap bulan",
+    "Buka setiap hari termasuk weekend",
+    "Sistem booking online 24/7 yang mudah"
+  ]
+}

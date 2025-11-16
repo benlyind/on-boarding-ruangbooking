@@ -1,0 +1,113 @@
+{
+  "business_type": "barbershop",
+  "business_name": "Kings Barbershop",
+  "location": {
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "address": "Jl. Dago No. 125, Coblong, Bandung 40135"
+  },
+  "contact": {
+    "whatsapp": "6282198765432",
+    "email": "hello@kingsbarbershop.id",
+    "phone": "+62 22 8765 4321"
+  },
+  "social_media": {
+    "instagram": "@kingsbarbershop.bdg"
+  },
+  "working_hours": {
+    "days": "Senin - Minggu",
+    "hours": "10:00 - 22:00"
+  },
+  "services": [
+    {
+      "name": "Classic Haircut",
+      "price": 50000,
+      "duration": 30,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Premium Haircut + Styling",
+      "price": 85000,
+      "duration": 45,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Kids Haircut",
+      "price": 40000,
+      "duration": 30,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Beard Trim & Shave",
+      "price": 35000,
+      "duration": 20,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Hair Coloring",
+      "price": 150000,
+      "duration": 60,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Hair Wash + Massage",
+      "price": 25000,
+      "duration": 15,
+      "capacity": 1,
+      "is_addon": true
+    },
+    {
+      "name": "Smoothing Pria",
+      "price": 300000,
+      "duration": 90,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Face Mask Treatment",
+      "price": 45000,
+      "duration": 20,
+      "capacity": 1,
+      "is_addon": true
+    },
+    {
+      "name": "Grooming Package Premium",
+      "price": 200000,
+      "duration": 90,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Membership Bulanan 4X",
+      "price": 280000,
+      "duration": 30,
+      "capacity": 1,
+      "is_addon": false
+    }
+  ],
+  "target_customer": "Pria modern usia 18-45 tahun yang peduli penampilan, mencari potongan rambut stylish dengan pelayanan profesional dan suasana nyaman",
+  "brand_vibe": "fun_energetic",
+  "brand_colors": {
+    "primary": "#1A1A1A",
+    "secondary": "#B8860B"
+  },
+  "unique_selling_point": "Barbershop modern dengan barber profesional, suasana maskulin yang nyaman, peralatan premium, dan hasil potongan yang rapi dan stylish sesuai karakter Anda",
+  "vision": "Menjadi barbershop pilihan utama pria modern di Bandung dengan standar pelayanan internasional dan hasil terbaik",
+  "key_advantages": [
+    "Barber berpengalaman dengan skill cutting & styling terbaik",
+    "Suasana barbershop maskulin dengan interior vintage modern",
+    "Gunting & clippers premium dari brand ternama",
+    "Produk pomade, wax, dan grooming berkualitas tinggi",
+    "Free coffee, tea, atau soft drink untuk setiap customer",
+    "WiFi gratis dan entertainment (TV, musik)",
+    "Lokasi strategis di pusat kota Bandung",
+    "Harga terjangkau dengan hasil premium",
+    "Membership program dengan benefit menarik",
+    "Booking online mudah tanpa antri lama"
+  ]
+}

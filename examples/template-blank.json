@@ -1,0 +1,60 @@
+{
+  "business_type": "salon_kecantikan",
+  "business_name": "Nama Bisnis Anda",
+  "location": {
+    "city": "Nama Kota",
+    "province": "Nama Provinsi",
+    "address": "Alamat lengkap bisnis Anda"
+  },
+  "contact": {
+    "whatsapp": "628xxxxxxxxxx",
+    "email": "email@bisnis.id",
+    "phone": "+62 xx xxxx xxxx"
+  },
+  "social_media": {
+    "instagram": "@namabisnis"
+  },
+  "working_hours": {
+    "days": "Senin - Sabtu",
+    "hours": "09:00 - 21:00",
+    "off_days": "Minggu dan Tanggal Merah"
+  },
+  "services": [
+    {
+      "name": "Nama Layanan 1",
+      "price": 100000,
+      "duration": 60,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Nama Layanan 2",
+      "price": 200000,
+      "duration": 90,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Nama Layanan 3",
+      "price": 300000,
+      "duration": 120,
+      "capacity": 1,
+      "is_addon": false
+    }
+  ],
+  "target_customer": "Deskripsi target customer Anda (demografi, kebutuhan, gaya hidup)",
+  "brand_vibe": "professional_trustworthy",
+  "brand_colors": {
+    "primary": "#4F46E5",
+    "secondary": "#7C3AED"
+  },
+  "unique_selling_point": "Keunggulan utama bisnis Anda yang membedakan dari kompetitor (max 300 chars)",
+  "vision": "Visi dan misi bisnis Anda",
+  "key_advantages": [
+    "Keunggulan 1",
+    "Keunggulan 2",
+    "Keunggulan 3",
+    "Keunggulan 4",
+    "Keunggulan 5"
+  ]
+}

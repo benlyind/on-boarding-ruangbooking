@@ -1,0 +1,37 @@
+{
+  "business_name": "FitZone Gym & Fitness",
+  "business_type": "gym",
+  "business_description": "Modern fitness center with state-of-the-art equipment, personal training, group classes, and wellness programs",
+  "target_audience": "Health-conscious individuals aged 20-45, fitness enthusiasts, and people looking to start their fitness journey",
+  "location": "Jakarta Selatan",
+  "brand_personality": "energetic, motivating, professional, results-driven",
+  "unique_selling_points": [
+    "24/7 gym access with keycard",
+    "Certified personal trainers",
+    "Modern equipment from top brands",
+    "Various group fitness classes (yoga, zumba, HIIT, spinning)",
+    "Spacious training areas",
+    "Sauna and locker facilities",
+    "Nutrition consultation available"
+  ],
+  "key_services": [
+    "Personal Training",
+    "Group Fitness Classes",
+    "Functional Training",
+    "Weight Training",
+    "Cardio Training",
+    "Yoga & Pilates",
+    "CrossFit Training",
+    "HIIT Sessions",
+    "Spinning Classes",
+    "Body Composition Analysis"
+  ],
+  "business_hours": "Monday-Sunday: 05:00-23:00 (24/7 for premium members)",
+  "contact_phone": "+62 21 5555 9999",
+  "contact_email": "info@fitzonegym.id",
+  "contact_address": "Jl. Sudirman No. 123, Jakarta Selatan 12190",
+  "website_url": "https://fitzonegym.id",
+  "instagram": "@fitzonegym.id",
+  "primary_color": "#FF6B35",
+  "secondary_color": "#004E89"
+}

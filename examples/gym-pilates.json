@@ -1,0 +1,114 @@
+{
+  "business_type": "gym_fitness",
+  "business_name": "Tata Studio Pilates",
+  "location": {
+    "city": "Tangerang",
+    "province": "Banten",
+    "address": "Ruko Modern Hub blok B (8,9,10), Kelapa Indah, Modernland, Tangerang City, Banten 15117"
+  },
+  "contact": {
+    "whatsapp": "6281299999248",
+    "email": "tatastudiopilates@gmail.com",
+    "phone": "+62 812 9999 9248"
+  },
+  "social_media": {
+    "instagram": "@tatastudiopilates"
+  },
+  "working_hours": {
+    "days": "Senin - Sabtu",
+    "hours": "09:00 - 20:00",
+    "off_days": "Minggu dan Tanggal Merah"
+  },
+  "services": [
+    {
+      "name": "Pilates Reformer 1X Session (GROUP)",
+      "price": 199000,
+      "duration": 60,
+      "capacity": 3,
+      "is_addon": false
+    },
+    {
+      "name": "Pilates Reformer 10X Session (GROUP)",
+      "price": 1590000,
+      "duration": 60,
+      "capacity": 3,
+      "is_addon": false
+    },
+    {
+      "name": "Pilates 1X Session (PRIVATE ONE)",
+      "price": 599000,
+      "duration": 60,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Pilates Postural Correction 1X Session (PRIVATE ONE)",
+      "price": 999000,
+      "duration": 60,
+      "capacity": 1,
+      "is_addon": false
+    },
+    {
+      "name": "Aerial Hoop 1X Session (GROUP)",
+      "price": 200000,
+      "duration": 60,
+      "capacity": 3,
+      "is_addon": false
+    },
+    {
+      "name": "Aerial Hammock 1X Session (GROUP)",
+      "price": 200000,
+      "duration": 60,
+      "capacity": 3,
+      "is_addon": false
+    },
+    {
+      "name": "PoleDance 1X Session (GROUP)",
+      "price": 300000,
+      "duration": 60,
+      "capacity": 3,
+      "is_addon": false
+    },
+    {
+      "name": "YOGA 1X Session (GROUP)",
+      "price": 120000,
+      "duration": 60,
+      "capacity": 3,
+      "is_addon": false
+    },
+    {
+      "name": "YOGA Golden Age & Prenatal 1X Session (GROUP)",
+      "price": 120000,
+      "duration": 60,
+      "capacity": 3,
+      "is_addon": false
+    },
+    {
+      "name": "Birthday Party Package - GLOW CELEBRATION (5 Pax)",
+      "price": 3250000,
+      "duration": 180,
+      "capacity": 5,
+      "is_addon": false
+    }
+  ],
+  "target_customer": "Wanita dan pria usia 20-50 tahun yang peduli dengan kesehatan, kebugaran (fitness), dan postur tubuh (postural correction), termasuk ibu hamil (prenatal), lansia (golden age), dan anak-anak (junior), mencari kelas pilates profesional dengan instruktur bersertifikat internasional",
+  "brand_vibe": "professional_trustworthy",
+  "brand_colors": {
+    "primary": "#000000",
+    "secondary": "#FFFFFF"
+  },
+  "unique_selling_point": "Studio pilates lengkap dengan Pilates Reformer, Aerial, PoleDance, Yoga. Instruktur bersertifikat internasional, fasilitas VIP room, shower room. Pilihan kelas GROUP dan PRIVATE untuk pengalaman yang disesuaikan dengan kebutuhan Anda",
+  "vision": "Menjadi studio pilates dan wellness terpercaya di Tangerang dengan memberikan pengalaman latihan yang berkualitas, aman, dan menyenangkan melalui instruktur profesional yang berdedikasi untuk membantu setiap klien bergerak, bertumbuh, dan bersinar dengan penuh rasa percaya diri",
+  "key_advantages": [
+    "Instruktur berpengalaman dan bersertifikat internasional dengan dedikasi penuh",
+    "Beragam pilihan kelas: Pilates Reformer, Aerial Hoop, Aerial Hammock, PoleDance, dan Yoga",
+    "Opsi kelas GROUP (minimal 3 peserta) dan PRIVATE (ONE/DUO) sesuai preferensi",
+    "Program khusus untuk berbagai segmen: Postural Correction, Prenatal, Golden Age, dan Junior",
+    "Fasilitas lengkap: VIP Room, Comfort Lobby, Shower Room, Hair Dryer",
+    "Paket Happy Hour dengan harga spesial untuk jam tertentu (11.00-15.00)",
+    "Trial package tersedia untuk mengenal kelas sebelum berkomitmen",
+    "Lokasi strategis di Modernland Tangerang dengan akses mudah",
+    "Sistem booking online 24/7 yang mudah dan praktis",
+    "Standar keselamatan dan kualitas tertinggi dengan pelatihan rutin instruktur"
+  ]
+}

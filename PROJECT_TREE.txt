@@ -1,0 +1,66 @@
+RUANGBOOKING AUTO-SETUP - Project Structure
+============================================
+
+ruangbooking-auto-setup/
+│
+├── 📄 README.md (Main documentation)
+├── 📄 FILE_STRUCTURE.md (THIS IS YOUR GUIDE!)
+├── 📄 package.json
+├── 📄 tsconfig.json
+├── 📄 .env
+│
+├── 📂 examples/ ⭐ START HERE!
+│   ├── 📖 README.md (Complete guide how to fill JSON)
+│   ├── 📋 INDEX.md (Quick navigation)
+│   ├── 📝 template-blank.json (Copy & edit this)
+│   ├── ✅ salon-kecantikan.json
+│   ├── ✅ barbershop.json
+│   ├── ✅ gym-pilates.json
+│   └── 📂 deprecated/ (Don't use - old files with errors)
+│       ├── README.md
+│       ├── sampel-pilates.json
+│       ├── sample-gym-input.json
+│       └── sample-salon-input.json
+│
+├── 📂 src/ (TypeScript source code)
+│   ├── server.ts
+│   ├── config/
+│   ├── routes/
+│   ├── services/
+│   │   ├── gemini.service.v2.ts (AI data generation)
+│   │   ├── imagen.service.ts (Image generation)
+│   │   ├── imagen-processor.service.ts (Image processing)
+│   │   ├── file-export.service.ts
+│   │   └── orchestrator.service.ts
+│   ├── schemas/
+│   │   ├── vendor-input.schema.ts
+│   │   └── booking-business.schema.ts
+│   └── prompts/
+│       ├── data-generation.prompt.ts
+│       └── query-generation.prompt.ts
+│
+├── 📂 dist/ (Compiled JavaScript - auto-generated)
+│
+├── 📂 Docs/ (Technical documentation)
+│   ├── IMPLEMENTATION_NOTES.md
+│   ├── PRE_GENERATION_CHECKLIST.md
+│   ├── ASPECT_RATIO_VERIFICATION.md
+│   ├── ASPECT_RATIO_FINAL.md
+│   ├── SAMPEL_PILATES_FIXES.md
+│   ├── SAMPLE_JSON_CREATED.md
+│   ├── image-size-audit.md
+│   └── image-promopt.txt
+│
+├── 📂 outputs/ (Generated results - auto-created)
+│   └── [business-name-date]/
+│       ├── data.json
+│       ├── summary.txt
+│       └── images/
+│           ├── categories/
+│           ├── services/
+│           ├── testimonials/
+│           ├── why-choose-us/
+│           └── other/
+│
+└── 📂 node_modules/ (NPM packages)
+
